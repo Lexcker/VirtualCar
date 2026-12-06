@@ -1,0 +1,200 @@
+.root-pane {
+    -fx-background-color: #0d1117;
+    -fx-font-family: "Segoe UI", "Inter", "Arial", sans-serif;
+}
+
+.card {
+    -fx-background-color: #151b24;
+    -fx-background-radius: 10;
+    -fx-border-color: #232c3b;
+    -fx-border-radius: 10;
+}
+
+.card-title {
+    -fx-text-fill: #8b9bb4;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.muted-caption {
+    -fx-text-fill: #7d8da6;
+    -fx-font-size: 12px;
+}
+
+.tick-label {
+    -fx-text-fill: #6c7c93;
+    -fx-font-size: 11px;
+}
+
+.meta-text {
+    -fx-text-fill: #c9d4e5;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.card-value-sm {
+    -fx-text-fill: #e6edf7;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.sub-metric {
+    -fx-text-fill: #9fb0c8;
+    -fx-font-size: 13px;
+}
+
+.metric-num {
+    -fx-text-fill: #eef3fa;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.val-warn {
+    -fx-text-fill: #eab308;
+}
+
+.val-crit {
+    -fx-text-fill: #ef4444;
+}
+
+.dial-readout {
+    -fx-text-fill: #f0f6fc;
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+.dial-hot {
+    -fx-text-fill: #f87171;
+}
+
+.gear-box {
+    -fx-background-color: #1e2836;
+    -fx-text-fill: #38bdf8;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 4 12 4 12;
+    -fx-background-radius: 6;
+    -fx-border-color: #2d3b50;
+    -fx-border-radius: 6;
+}
+
+.badge {
+    -fx-padding: 5 11 5 11;
+    -fx-background-radius: 6;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.badge-online {
+    -fx-background-color: rgba(34, 197, 94, 0.14);
+    -fx-text-fill: #4ade80;
+}
+
+.badge-offline {
+    -fx-background-color: rgba(239, 68, 68, 0.16);
+    -fx-text-fill: #f87171;
+}
+
+.badge-engine-on {
+    -fx-background-color: rgba(56, 189, 248, 0.14);
+    -fx-text-fill: #38bdf8;
+}
+
+.badge-neutral {
+    -fx-background-color: #1d2532;
+    -fx-text-fill: #94a3b8;
+}
+
+.fuel-bar > .track {
+    -fx-background-color: #202938;
+    -fx-background-radius: 6;
+}
+
+.fuel-bar > .bar {
+    -fx-background-color: #38bdf8;
+    -fx-background-radius: 6;
+}
+
+.fuel-bar.fuel-low > .bar {
+    -fx-background-color: #ef4444;
+}
+
+.car-silhouette {
+    -fx-fill: #1c2430;
+    -fx-stroke: #334155;
+    -fx-stroke-width: 1.5;
+}
+
+.car-axis-label {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.tire-pill {
+    -fx-padding: 7 10 7 10;
+    -fx-background-radius: 7;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.tire-ok {
+    -fx-background-color: #1b2432;
+    -fx-text-fill: #cbd5e1;
+    -fx-border-color: #2c394d;
+    -fx-border-radius: 7;
+}
+
+.tire-low {
+    -fx-background-color: rgba(239, 68, 68, 0.18);
+    -fx-text-fill: #fca5a5;
+    -fx-border-color: #ef4444;
+    -fx-border-radius: 7;
+}
+
+.speed-chart .chart-plot-background {
+    -fx-background-color: #10151d;
+    -fx-background-radius: 6;
+}
+
+.speed-chart .chart-series-line {
+    -fx-stroke: #38bdf8;
+    -fx-stroke-width: 2px;
+}
+
+.speed-chart .axis-label {
+    -fx-text-fill: #8b9bb4;
+    -fx-font-size: 11px;
+}
+
+.speed-chart .axis-tick-mark,
+.speed-chart .axis-minor-tick-mark {
+    -fx-stroke: #334155;
+}
+
+.offline-banner {
+    -fx-background-color: rgba(239, 68, 68, 0.15);
+    -fx-border-color: #ef4444;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10 16 10 16;
+    -fx-text-fill: #fecaca;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.no-warnings {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 13px;
+}
+
+.warning-item {
+    -fx-padding: 7 12 7 12;
+    -fx-background-radius: 6;
+    -fx-background-color: rgba(239, 68, 68, 0.18);
+    -fx-text-fill: #fca5a5;
+    -fx-border-color: rgba(239, 68, 68, 0.5);
+    -fx-border-radius: 6;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
